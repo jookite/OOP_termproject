@@ -6,7 +6,7 @@ Write a program in a simple assembly language, encode it to binary, and watch th
 
 ## Quick look
 
-`count.txt`
+`examples/count.txt`
 
 ```asm
 MOV R0, 3
@@ -30,8 +30,8 @@ PRINT 0
 You need Python 3 and a C++ compiler, or open `OOP_termproject.sln` in Visual Studio.
 
 ```bash
-g++ -std=c++17 *.cpp -o vm
-python3 encode.py count.txt count.bin
+g++ -std=c++17 src/*.cpp -o vm
+python3 tools/encode.py examples/count.txt count.bin
 ./vm count.bin
 ```
 
@@ -61,9 +61,18 @@ flowchart LR
 
 - `VMContext` keeps the registers, stack and program, and runs the main loop
 - `Instruction` holds the 11 instruction classes
-- `encode.py` turns assembly into bytecode
+- `tools/encode.py` turns assembly into bytecode
 
 We checked all 11 instructions with 71 test cases, including overflow, stack underflow and invalid operands.
+
+## Folders
+
+| Folder | Contents |
+| :-- | :-- |
+| `src` | Virtual machine source code |
+| `tools` | Assembler that turns text into bytecode |
+| `examples` | Sample programs |
+| `tests` | Bytecode files used for testing |
 
 ## About
 

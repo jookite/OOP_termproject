@@ -127,13 +127,13 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Instruction.cpp" />
-    <ClCompile Include="main.cpp" />
-    <ClCompile Include="VMContext.cpp" />
+    <ClCompile Include="src\Instruction.cpp" />
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\VMContext.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Instruction.h" />
-    <ClInclude Include="VMContext.h" />
+    <ClInclude Include="src\Instruction.h" />
+    <ClInclude Include="src\VMContext.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

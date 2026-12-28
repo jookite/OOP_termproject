@@ -18,21 +18,21 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="main.cpp">
+    <ClCompile Include="src\main.cpp">
       <Filter>소스 파일\test1</Filter>
     </ClCompile>
-    <ClCompile Include="VMContext.cpp">
+    <ClCompile Include="src\VMContext.cpp">
       <Filter>소스 파일\test1</Filter>
     </ClCompile>
-    <ClCompile Include="Instruction.cpp">
+    <ClCompile Include="src\Instruction.cpp">
       <Filter>소스 파일\test1</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="VMContext.h">
+    <ClInclude Include="src\VMContext.h">
       <Filter>소스 파일\test1</Filter>
     </ClInclude>
-    <ClInclude Include="Instruction.h">
+    <ClInclude Include="src\Instruction.h">
       <Filter>소스 파일\test1</Filter>
     </ClInclude>
   </ItemGroup>
