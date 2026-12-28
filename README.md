@@ -77,3 +77,5 @@ We checked all 11 instructions with 71 test cases, including overflow, stack und
 ## About
 
 Term project by a team of four for Object-Oriented Design at Chungnam National University, fall 2025.
+
+My role: designed test cases and worked on error handling for invalid operands.
